@@ -1,0 +1,43 @@
+INFORME DE LIMPIEZA DE DATOS
+
+Proyecto: Análisis de precios de combustibles en República Dominicana
+
+1. PROCESAMIENTO GENERAL
+Se procesaron diez datasets mediante Python y Pandas.
+Se leyeron archivos Excel y CSV.
+Se normalizaron encabezados y espacios exteriores de textos.
+Se conservaron los archivos originales sin modificaciones.
+
+2. CANASTA BÁSICA
+Se identificaron doce valores faltantes en 2026.
+Los valores corresponden a noviembre y diciembre.
+Se conservaron como valores nulos.
+Su disponibilidad oficial queda pendiente de verificar.
+
+3. IPC POR ARTÍCULOS
+Filas originales: 9694
+Filas resultantes: 9307
+Duplicados exactos eliminados: 387
+Los valores faltantes existentes se conservaron.
+Las bases estadísticas deben respetarse durante el análisis.
+La estructura de los nulos requiere revisión documental.
+
+4. PRECIOS DE COMBUSTIBLES
+Registros con GLP igual a cero: 5
+Valores no numéricos de GLP: 0
+No se modificaron los valores anómalos.
+Las anomalías se registraron en archivos separados.
+Su interpretación requiere contraste con fuentes oficiales.
+
+5. VALIDACIONES
+Se verificaron las cantidades de filas y columnas.
+Se compararon los valores nulos antes y después.
+Se comprobaron los encabezados y duplicados.
+Se confirmó que los CSV exportados se pueden leer.
+Se comprobó la conservación de dimensiones y encabezados.
+
+6. LIMITACIONES
+La limpieza no certifica la exactitud de las fuentes originales.
+No se realizaron imputaciones ni interpolaciones.
+No se modificaron los precios originales.
+Las anomalías pendientes deben revisarse antes de interpretarlas.

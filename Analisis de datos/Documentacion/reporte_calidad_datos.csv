@@ -1,0 +1,11 @@
+﻿archivo,archivo_salida,filas_originales,filas_finales,filas_eliminadas,columnas_originales,columnas_finales,nulos_originales,nulos_finales,duplicados_originales,duplicados_finales,exportacion_verificada
+BCRD - Históricodiario de tasas de cambio dolar.xlsx,BCRD - Históricodiario de tasas de cambio dolar_limpio.csv,4126,4126,0,9,9,0,0,0,0,True
+Costo_Canasta_quintiles_anio_2018_2026.xlsx,Costo_Canasta_quintiles_anio_2018_2026_limpio.csv,9,9,0,81,81,12,12,0,0,True
+crude_price_brent-europe.xlsx,crude_price_brent-europe_limpio.csv,851,851,0,2,2,0,0,0,0,True
+crude_prices_west-texas-intr.xlsx,crude_prices_west-texas-intr_limpio.csv,870,870,0,2,2,0,0,0,0,True
+dataset_ipc_grupos_bienes_servicios_1999_2026.xlsx,dataset_ipc_grupos_bienes_servicios_1999_2026_limpio.csv,28,28,0,13,13,0,0,0,0,True
+dataset_ipc_precio_consumidor_anual_1984_2026.xlsx,dataset_ipc_precio_consumidor_anual_1984_2026_limpio.csv,43,43,0,10,10,0,0,0,0,True
+IPC_articulos__2011_2026.xlsx,IPC_articulos__2011_2026_limpio.csv,9694,9307,387,21,21,56825,54758,387,0,True
+precios-de-combustibles-2010-2026.xlsx,precios-de-combustibles-2010-2026_limpio.csv,882,882,0,26,26,0,0,0,0,True
+Cushing_OK_WTI_Spot_Price_FOB.csv,Cushing_OK_WTI_Spot_Price_FOB_limpio.csv,490,490,0,2,2,0,0,0,0,True
+Europe_Brent_Spot_Price_FOB.csv,Europe_Brent_Spot_Price_FOB_limpio.csv,474,474,0,2,2,0,0,0,0,True
